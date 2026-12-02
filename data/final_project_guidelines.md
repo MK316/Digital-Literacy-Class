@@ -1,6 +1,6 @@
 ## 📋 Final Project Guidelines
 
-### AI Use
+### READ: on AI Use
 
 [GenAI 대화 규칙]
 ① 과제당 새 채팅 하나. 메모리·맞춤 지시(custom instructions)는 끄세요.
