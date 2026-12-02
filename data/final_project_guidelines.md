@@ -3,10 +3,11 @@
 ### ⛳ READ: on AI Use
 
 [GenAI 대화 규칙]
-① 과제당 새 채팅 하나. 메모리·맞춤 지시(custom instructions)는 끄세요.
-② 첫 메시지는 아래 공통 First Prompt를 그대로 입력하세요.
-③ 고칠 때는 이전 메시지를 편집하지 말고 새 메시지로 말하세요.
-④ **대화 공유 링크**와 PDF를 둘 다 제출하세요.
+
+① 과제당 새 채팅 하나. 메모리·맞춤 지시(custom instructions)는 끄세요.  
+② 첫 메시지는 아래 공통 First Prompt를 그대로 입력하세요.  
+③ 고칠 때는 이전 메시지를 편집하지 말고 새 메시지로 말하세요.  
+④ **대화 공유 링크**와 PDF를 둘 다 제출하세요.  
 ⑤ 대화 로그는 제출 여부로만 채점합니다. 내용은 점수와 무관합니다.
 
 + 공통 First Prompt: Copy and paste to start.
