@@ -49,7 +49,7 @@ the 15-minute presentation limit.
 | Learning Focus 2: Activity demonstration | 4 min |
 | Design rationale and reflection | 3 min |
 | **Group presentation** | (Total **15 mins** +/- 5 mins) |
-| + Q&A and discussion | 10 min |
+| + Q&A and feedback | 5 ~ 10 min |
 | **Total** | **25 min** |
 
 ### 4. Build a multipage Streamlit app
