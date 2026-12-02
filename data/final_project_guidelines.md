@@ -1,4 +1,4 @@
-## 📋 Final Project Guidelines
+## 📋 Final Project Guidelines (10 PM, 12/9)
 
 ### ⛳ READ: on AI Use
 
