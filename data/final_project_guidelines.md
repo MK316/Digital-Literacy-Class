@@ -11,8 +11,15 @@
 ⑤ 대화 로그는 제출 여부로만 채점합니다. 내용은 점수와 무관합니다.
 
 + 공통 First Prompt: Copy and paste to start.
+  
 ```
-For the rest of this chat, do not use an interactive preview as the main output. Whenever you create or revise an activity or app, always provide the complete, up-to-date source code in the appropriate language and file format (e.g., HTML for web apps or Python for Streamlit apps). Provide each file in a separate code block, clearly indicating its filename. Include any additional files required to run the app, such as requirements.txt, when necessary. Do not provide only the changed parts of the code unless explicitly requested.
+For the rest of this chat, do not use an interactive preview as the main output.
+Whenever you create or revise an activity or app, always provide the complete,
+up-to-date source code in the appropriate language and file format
+(e.g., HTML for web apps or Python for Streamlit apps).
+Provide each file in a separate code block, clearly indicating its filename.
+Include any additional files required to run the app, such as requirements.txt,
+when necessary. Do not provide only the changed parts of the code unless explicitly requested.
 ```
 
 ### 1. Select a lesson
