@@ -133,7 +133,7 @@ For each activity, demonstrate:
 - What the teacher will do
 - What the learners will do
 - How digital resources will support learning
-- How students' learning will be checked
+- How students' learning will be checked (both for learners & teachers)
 
 Demonstrate each activity as it would take place in 
 an actual classroom.
