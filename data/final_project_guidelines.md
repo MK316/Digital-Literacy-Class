@@ -396,7 +396,7 @@ and developing digital learning resources.]
 - [ ] Prepared two representative activity demonstrations
 - [ ] Prepared the group presentation
 - [ ] Prepared AI conversation share links and PDFs for submission
-- [ ] Submit Final project link and files online (📌[Google form](https://forms.gle/mGVChAuTVgVoWChCA))
+- [ ] Submit Final project link and files online
 
 ---
 
