@@ -1,5 +1,19 @@
 ## 📋 Final Project Guidelines
 
+### AI Use
+
+[GenAI 대화 규칙]
+① 과제당 새 채팅 하나. 메모리·맞춤 지시(custom instructions)는 끄세요.
+② 첫 메시지는 아래 공통 First Prompt를 그대로 입력하세요.
+③ 고칠 때는 이전 메시지를 편집하지 말고 새 메시지로 말하세요.
+④ **대화 공유 링크**와 PDF를 둘 다 제출하세요.
+⑤ 대화 로그는 제출 여부로만 채점합니다. 내용은 점수와 무관합니다.
+
++ 공통 First Prompt: Copy and paste to start.
+```
+For the rest of this chat, do not use an interactive preview as the main output. Whenever you create or revise an activity or app, always provide the complete, up-to-date source code in the appropriate language and file format (e.g., HTML for web apps or Python for Streamlit apps). Provide each file in a separate code block, clearly indicating its filename. Include any additional files required to run the app, such as requirements.txt, when necessary. Do not provide only the changed parts of the code unless explicitly requested.
+```
+
 ### 1. Select a lesson
 
 Choose either Lesson 3 or Lesson 5 as your source material.
@@ -161,3 +175,224 @@ All group members should participate in the presentation.
 > **Remember: You are designing a lesson, not just building an app.**
 >
 > Focus on the learning experience, not just the technology.
+
+---
+
+# md file sample to copy
+
+
++ repository name: **F26G1_finalproject**
++ Create a readme.md file on your project repository, and copy & paste the code below to start.
++ 
+```
+
+# 🎓 Final Project: [Project Title]
+
+> **Template Instructions**
+>
+> This template provides a basic structure for your final project.
+> You may add, modify, or reorganize sections as needed to suit
+> your lesson design.
+>
+> Replace the placeholders with your own content.
+> You may delete these instructions and other guiding questions
+> after copying this template into your README.md file.
+
+## 1. Project Information
+
+| Item | Description |
+|---|---|
+| Group | Group [Number] |
+| Members | [Names] |
+| Selected textbook lesson | Lesson [3 or 5] |
+| Lesson topic | [Topic] |
+| Target learners | [School level and grade] |
+| Lesson duration | [e.g., 45 minutes] |
+| Learning Focus 1 | [Language learning area] |
+| Learning Focus 2 | [Language learning area] |
+| Streamlit website | [Website link] |
+| Video tour | [Video link] |
+
+## 2. Lesson Overview
+
+[Briefly introduce the lesson topic, target learners,
+and the overall purpose of your lesson.]
+
+### Learning Objectives
+
+By the end of the lesson, students will be able to:
+
+- [Learning objective related to Focus 1]
+- [Learning objective related to Focus 2]
+- [Additional learning objective, if needed]
+
+## 3. Lesson Plan
+
+[Describe the overall sequence of your lesson.
+Adjust the stages and time allocation as needed.]
+
+| Stage | Time | Teacher Activities | Learner Activities | Digital Resources |
+|---|---:|---|---|---|
+| Introduction | [ ] min | | | |
+| Learning Activity 1 | [ ] min | | | |
+| Learning Activity 2 | [ ] min | | | |
+| Review and Assessment | [ ] min | | | |
+| **Total** | **[ ] min** | | | |
+
+## 4. Learning Activities
+
+### 4.1. Learning Focus 1: [Language Learning Area]
+
+**Activity Title:** [Title]
+
+**Learning Objective**
+
+[What will students learn through this activity?]
+
+**Activity Description**
+
+[Briefly describe the activity and how it works.]
+
+**Teacher Activities**
+
+- [What will the teacher do?]
+- [How will the teacher guide or support learners?]
+
+**Learner Activities**
+
+- [What will the learners do?]
+- [How will they practice or demonstrate their learning?]
+
+**Digital Resources**
+
+- [Name or link of the app or digital resource]
+- [How does the resource support learning?]
+
+**Assessment and Feedback**
+
+- Learners: [How will learners check their own learning?]
+- Teacher: [How will the teacher monitor and assess learning?]
+
+### 4.2. Learning Focus 2: [Language Learning Area]
+
+**Activity Title:** [Title]
+
+**Learning Objective**
+
+[What will students learn through this activity?]
+
+**Activity Description**
+
+[Briefly describe the activity and how it works.]
+
+**Teacher Activities**
+
+- [What will the teacher do?]
+- [How will the teacher guide or support learners?]
+
+**Learner Activities**
+
+- [What will the learners do?]
+- [How will they practice or demonstrate their learning?]
+
+**Digital Resources**
+
+- [Name or link of the app or digital resource]
+- [How does the resource support learning?]
+
+**Assessment and Feedback**
+
+- Learners: [How will learners check their own learning?]
+- Teacher: [How will the teacher monitor and assess learning?]
+
+## 5. Website Structure
+
+[Introduce the main pages of your Streamlit website
+and explain how they relate to your lesson plan.
+Add or remove pages as needed.]
+
+| Page | Main Content and Function |
+|---|---|
+| Home | [Lesson introduction and navigation] |
+| [Page title] | [Content and purpose] |
+| [Page title] | [Content and purpose] |
+| [Page title] | [Content and purpose] |
+
+## 6. Video Tour
+
+- **Video title:** [Title]
+- **Duration:** [3–5 minutes]
+- **Language:** English
+- **Video link:** [Insert link]
+
+[Briefly describe what visitors can learn from your
+guided tour of the website.]
+
+## 7. Design Rationale
+
+[Explain the educational reasons behind your lesson
+and website design.]
+
+Consider the following questions:
+
+- Why did you choose these two learning focuses?
+- How are the two learning focuses connected?
+- Why did you choose these particular learning activities?
+- How do digital resources enhance students' learning?
+- What makes your lesson suitable for the target learners?
+
+## 8. Group Reflection
+
+[Reflect on your experience of designing a lesson
+and developing digital learning resources.]
+
+- What did your group learn from this project?
+- What challenges did you encounter, and how did you address them?
+- What would you improve before using this lesson
+  in an actual classroom?
+
+## 9. Resources and AI Use
+
+### Learning Materials and References
+
+- [Textbook information]
+- [External learning materials or websites, if used]
+- [Other references, if applicable]
+
+### Digital Tools
+
+- Streamlit
+- GitHub
+- [Other tools, if used]
+
+### Generative AI
+
+- AI tools used: [Names of AI tools]
+- Conversation share link(s): [Insert link(s)]
+- Conversation log PDF(s): [Filename(s) or link(s)]
+
+## 10. Final Project Checklist
+
+- [ ] Selected a textbook lesson
+- [ ] Identified two complementary learning focuses
+- [ ] Defined clear learning objectives
+- [ ] Developed a lesson plan
+- [ ] Built a multipage Streamlit app
+- [ ] Integrated digital learning activities
+- [ ] Tested page navigation and external links
+- [ ] Tested all learning activities and functions
+- [ ] Checked classroom usability
+- [ ] Deployed the app to Streamlit Cloud
+- [ ] Created a 3–5 minute video tour in English
+- [ ] Added the video link to the website
+- [ ] Prepared two representative activity demonstrations
+- [ ] Prepared the group presentation
+- [ ] Prepared AI conversation share links and PDFs for submission
+
+---
+
+*Designed by Group [Number]*
+
+*Digital Literacy and English Education | Fall 2026*
+
+```
