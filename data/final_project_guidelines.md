@@ -184,6 +184,7 @@ All group members should participate in the presentation.
 >
 > Focus on the learning experience, not just the technology.
 
+
 ---
 
 # md file sample to copy
@@ -191,7 +192,8 @@ All group members should participate in the presentation.
 
 + repository name: **F26G1_finalproject**
 + Create a readme.md file on your project repository, and copy & paste the code below to start.
-+ 
++ Final app link and file submission 📌[Google form](https://forms.gle/mGVChAuTVgVoWChCA)
+  
 ```
 
 # 🎓 Final Project: [Project Title]
