@@ -137,9 +137,10 @@ Each group will have 25 minutes in total.
 | Learning Focus 1: Activity demonstration | 4 min |
 | Learning Focus 2: Activity demonstration | 4 min |
 | Design rationale and reflection | 3 min |
-| **Group presentation** | **15 min** |
-| Q&A and discussion | 10 min |
+| **Group presentation** | (Total **15 mins** +/- 5 mins) |
+| + Q&A and feedback | 5 ~ 10 min |
 | **Total** | **25 min** |
+
 
 #### 🎯 Presentation Guidelines
 
