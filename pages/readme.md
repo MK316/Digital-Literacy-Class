@@ -19,7 +19,7 @@
 | **W12** | **11/26** | **Final Project: PBL II** <br> App designing and group work <br> App development <br> Using AI in language teaching | [Koç & Savaş (2025)](https://padlet.com/mirankim316/digital-literacy-english-education-qx71ehqa4rua3mpk/wish/dMA1W8K7v99XZ4OV) - Online video recoring (15 mins)) G6 <br> - [Streamlit multipage](https://github.com/MK316/streamlitsample/blob/main/multipages.md)<br> SQLlite & Supabase <br> AI-video making|  |
 | **W13** | **12/3** | **Final Project: PBL III** <br> App designing reationale <br> Developing learner-centered educational tools | Anchor task #3, Final project planning, Group discussion| + Group work (3 hrs)<br>📌 [Final project guideline](https://github.com/MK316/Digital-Literacy-Class/blob/main/data/final_project_guidelines.md) |
 | **W14** | **12/10** | 🌈 **Final Project: Presentation** <br> Showcasing student projects <br> Testing and peer feedback <br> Revising the final project | | [Final project link to upload](https://docs.google.com/spreadsheets/d/1knnx8Om_gb21AjS6Aa6lGv_dyU-sNAGOMHCcX6vupiQ/edit?usp=sharing)|
-| **W15** | **12/17** | 🌈 **Final Report** | Peer evaluation and feedback <br> Reflection and self-evaluation | |
+| **W15** | **12/17** | 🌈 **Final Report** | Peer evaluation and feedback <br> Reflection and self-evaluation |1. [Reflection essay format to download](https://docs.google.com/document/d/1MgU_tQn1Sn5NJJCXjN7zHxc9zXvSdhYA/edit?usp=sharing&ouid=105815276171464608659&rtpof=true&sd=true)<br>2. [Final reflection survey](https://forms.gle/vg9rRMLsGxbFUNXv7) |
 
 ### References
 
