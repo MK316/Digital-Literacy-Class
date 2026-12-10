@@ -29,14 +29,15 @@ Base your evaluation on the presentation, activity demonstrations, and discussio
 
 | Item | Criterion | What to consider |
 | --- | --- | --- |
-| Q4 | **Learning Objectives** | Are the learning objectives clearly stated and appropriate for the target learners? Do they identify what students are expected to learn? |
-| Q5 | **App Design** | Is the multipage app logically organized? Can learners and teachers easily find and use the materials and activities? |
-| Q6 | **Learning Focus 1** | Do the first set of activities help learners achieve the objectives of the first language learning focus? |
-| Q7 | **Learning Focus 2** | Do the second set of activities help learners achieve the objectives of the second language learning focus? |
-| Q8 | **Lesson Coherence** | Are the two learning focuses meaningfully connected? Do the activities form a coherent lesson rather than a collection of separate exercises? |
-| Q9 | **Learner Engagement** | Do the activities encourage learners to think, respond, practice, or actively use English rather than simply view information? |
-| Q10 | **Design Rationale** | Does the group explain why it designed the app and activities in this way? Are its design choices supported by educational considerations? |
-| Q11 | **Classroom Applicability** | Could the app be used meaningfully in an actual English classroom, considering learners' levels, lesson time, and the roles of teachers and students? |
+| Q4 | **Learning Objectives (학습 목표)** | Are the learning objectives clearly stated and appropriate for the target learners? Do they identify what students are expected to learn? (학습 목표가 명확하게 제시되었으며 대상 학습자에게 적절한가? 학생들이 무엇을 배우게 되는지 구체적으로 제시하는가?) |
+| Q5 | **App Design (앱 설계)** | Is the multipage app logically organized? Can learners and teachers easily find and use the materials and activities? (멀티페이지 앱이 논리적으로 구성되어 있는가? 학습자와 교사가 자료와 활동을 쉽게 찾아 활용할 수 있는가?) |
+| Q6 | **Learning Focus 1 (학습 영역 1)** | Do the first set of activities help learners achieve the objectives of the first language learning focus? (첫 번째 학습 활동이 해당 언어 학습 영역의 목표를 달성하는 데 도움이 되는가?) |
+| Q7 | **Learning Focus 2 (학습 영역 2)** | Do the second set of activities help learners achieve the objectives of the second language learning focus? (두 번째 학습 활동이 해당 언어 학습 영역의 목표를 달성하는 데 도움이 되는가?) |
+| Q8 | **Lesson Coherence (수업의 연계성)** | Are the two learning focuses meaningfully connected? Do the activities form a coherent lesson rather than a collection of separate exercises? (두 학습 영역이 유기적으로 연결되어 있는가? 개별 연습 문제의 단순한 모음이 아니라 일관성 있는 하나의 수업으로 구성되어 있는가?) |
+| Q9 | **Learner Engagement (학습자 참여)** | Do the activities encourage learners to think, respond, practice, or actively use English rather than simply view information? (단순히 정보를 보는 데 그치지 않고 학습자가 생각하고, 응답하고, 연습하거나 영어를 능동적으로 사용하도록 유도하는가?) |
+| Q10 | **Design Rationale (설계의 교육적 근거)** | Does the group explain why it designed the app and activities in this way? Are its design choices supported by educational considerations? (조별로 앱과 활동을 이렇게 설계한 이유를 설명하는가? 설계상의 선택에 교육적 근거가 있는가?) |
+| Q11 | **Classroom Applicability (수업 적용 가능성)** | Could the app be used meaningfully in an actual English classroom, considering learners' levels, lesson time, and the roles of teachers and students? (학습자의 수준, 수업 시간, 교사와 학생의 역할을 고려할 때 실제 영어 수업에서 유의미하게 활용할 수 있는가?) |
+
 
 > **Remember:** An app does not need to be technically complex to be educationally effective. Focus on the alignment between learning objectives, learning activities, and classroom use.
 
