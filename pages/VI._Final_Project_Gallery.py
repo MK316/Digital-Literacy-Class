@@ -622,7 +622,7 @@ AI_MOVIE_URL = "https://youtu.be/f9mZyQEBnXc"  # Paste your YouTube video URL he
 # ==================================================
 # Main Page
 # ==================================================
-st.title("📘 Digital Literacy and English Education")
+# st.title("📘 Digital Literacy and English Education")
 st.caption("Fall 2026 | Final Group Project")
 
 intro, guideline, samples, ai_movie, final_projects = st.tabs([
