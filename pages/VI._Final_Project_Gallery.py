@@ -16,6 +16,39 @@ MINI_PROJECT_APPS = {
 
 
 # ==================================================
+# Final Projects: Fall 2026 (Groups 1–6)
+# ==================================================
+# App URL is an optional manual fallback. The Streamlit website row in
+# README.md is checked first, so updated deployment links are picked up.
+FALL_2026_FINAL_PROJECTS = {
+    "Group 1": {
+        "app": "https://g1-final.streamlit.app/",
+        "github": "https://github.com/mcw4793/F26G1_finalproject/blob/main/README.md",
+    },
+    "Group 2": {
+        "app": "https://jxu2nmghwbua53prsfaemz.streamlit.app/",
+        "github": "https://github.com/u-109/F26G2_finalproject/blob/main/README.md",
+    },
+    "Group 3": {
+        "app": "https://hell0world.streamlit.app/",
+        "github": "https://github.com/hej8419/F26G3_finalproject/blob/main/README.md",
+    },
+    "Group 4": {
+        "app": "https://happyb-day.streamlit.app/",
+        "github": "https://github.com/deunnim/G4_Final_Project/blob/main/README.md",
+    },
+    "Group 5": {
+        "app": "https://hello-to-new-world.streamlit.app/",
+        "github": "https://github.com/soomin927/F26G5_finalproject/blob/main/README.md",
+    },
+    "Group 6": {
+        "app": "https://birthday-english-trip.streamlit.app/",
+        "github": "https://github.com/dlwldk0624/F26G6_finalproject/blob/main/README.md",
+    },
+}
+
+
+# ==================================================
 # Final Projects: Spring 2025 (Groups 1–3)
 # ==================================================
 FINAL_PROJECTS = {
@@ -124,6 +157,139 @@ def get_korean_font():
 
     except (requests.RequestException, OSError):
         return None
+
+
+def get_raw_readme_url(url):
+    """Convert a GitHub README file link into a raw content URL."""
+    from urllib.parse import urlsplit, urlunsplit
+
+    parsed = urlsplit(url.strip())
+    if parsed.hostname == "raw.githubusercontent.com":
+        return urlunsplit(("https", parsed.netloc, parsed.path, "", ""))
+    if parsed.hostname == "github.com":
+        parts = parsed.path.strip("/").split("/")
+        if len(parts) >= 5 and parts[2] == "blob":
+            raw_path = "/".join(parts[:2] + parts[3:])
+            return f"https://raw.githubusercontent.com/{raw_path}"
+    raise ValueError("Please enter a GitHub README file URL or a raw URL.")
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def load_final_project_readme(url):
+    """Load the README as Markdown; refresh cached content after 60 seconds."""
+    import requests
+
+    response = requests.get(url, timeout=10)
+    response.raise_for_status()
+    return response.content.decode("utf-8-sig")
+
+
+def find_streamlit_app_url(readme):
+    """Find the deployment URL in the README's Streamlit website row."""
+    import re
+
+    for line in readme.splitlines():
+        # Match the project-information field, not sample or reference apps.
+        if re.search(r"\bstreamlit\s+(?:website|app|url|link)\b", line, re.I):
+            match = re.search(
+                r"https://[a-z0-9-]+\.streamlit\.app(?=/|[\s)>\]\"']|$)",
+                line,
+                re.I,
+            )
+            if match:
+                return match.group(0) + "/"
+    return ""
+
+
+def display_fall_2026_final_project():
+    """Presentation gallery for the six Fall 2026 final projects."""
+    from html import escape
+    from urllib.parse import urlsplit
+    import requests
+
+    st.markdown("## 🏆 Fall 2026 Final Projects")
+    st.write(
+        "Explore the multipage English learning applications "
+        "developed by six groups."
+    )
+
+    group = st.selectbox(
+        "Select a group to view its final project:",
+        list(FALL_2026_FINAL_PROJECTS),
+        key="fall_2026_final_project_group",
+    )
+    project = FALL_2026_FINAL_PROJECTS[group]
+    st.markdown(f"### 🌱 {group} — Final Project")
+
+    # Fetch once so the app button can use the current README deployment URL.
+    github_url = project["github"].strip()
+    readme = ""
+    readme_error = False
+    if github_url:
+        try:
+            raw_url = get_raw_readme_url(github_url)
+            with st.spinner("Loading project overview..."):
+                readme = load_final_project_readme(raw_url)
+        except (requests.RequestException, ValueError):
+            readme_error = True
+
+    # Orange launch button (opens in a separate browser tab).
+    app_url = find_streamlit_app_url(readme) or project["app"].strip()
+    if app_url and urlsplit(app_url).scheme in ("https", "http") and urlsplit(app_url).netloc:
+        safe_url = escape(app_url, quote=True)
+        safe_group = escape(group)
+        st.markdown(
+            f"""
+            <style>
+                a.final-project-launch {{
+                    display: block;
+                    background-color: #E87519;
+                    color: #FFFFFF !important;
+                    text-align: center;
+                    padding: 12px 20px;
+                    border-radius: 8px;
+                    font-weight: 600;
+                    text-decoration: none !important;
+                    transition: background-color 0.15s ease;
+                }}
+                a.final-project-launch:hover {{
+                    background-color: #C85D0B;
+                    color: #FFFFFF !important;
+                }}
+                a.final-project-launch:focus-visible {{
+                    outline: 3px solid #E87519;
+                    outline-offset: 3px;
+                }}
+            </style>
+            <a class="final-project-launch" href="{safe_url}"
+               target="_blank" rel="noopener noreferrer">
+                🚀 Launch {safe_group}'s Application ↗
+            </a>
+            """,
+            unsafe_allow_html=True,
+        )
+        st.caption("Opens in a new browser tab.")
+    else:
+        st.info("The application link has not been added yet.")
+
+    st.divider()
+    st.markdown("### 📄 Project Overview")
+
+    # Display the selected group's README directly on this page.
+    if not github_url:
+        st.info("The README.md link has not been added yet.")
+        return
+
+    if readme_error:
+        st.warning("Unable to load the README. Please check the GitHub link and repository access.")
+    elif readme.strip():
+        st.markdown(readme, unsafe_allow_html=False)
+    else:
+        st.info("The README.md file is empty.")
+
+    st.divider()
+    if urlsplit(github_url).scheme in ("http", "https") and urlsplit(github_url).hostname in ("github.com", "raw.githubusercontent.com"):
+        st.link_button("📁 View README.md on GitHub", github_url)
 
 
 def display_final_project(group_name):
@@ -459,11 +625,12 @@ AI_MOVIE_URL = "https://youtu.be/f9mZyQEBnXc"  # Paste your YouTube video URL he
 st.title("📘 Digital Literacy and English Education")
 st.caption("Fall 2026 | Final Group Project")
 
-intro, guideline, samples, ai_movie = st.tabs([
+intro, guideline, samples, ai_movie, final_projects = st.tabs([
     "📘 Introduction",
     "📋 Guideline",
     "💡 Samples",
     "🎬 AI Movie",
+    "🏆 Final Projects",
 ])
 
 with intro:
@@ -579,3 +746,10 @@ with ai_movie:
         st.video(AI_MOVIE_URL)
     else:
         st.info("The sample video will be available soon.")
+
+
+# ==================================================
+# Final Projects: Fall 2026
+# ==================================================
+with final_projects:
+    display_fall_2026_final_project()
