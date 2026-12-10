@@ -638,13 +638,14 @@ LESSON_VIDEO_TOURS = {
 # st.title("📘 Digital Literacy and English Education")
 st.caption("Fall 2026 | Final Group Project")
 
-intro, guideline, samples, ai_movie, final_projects, lesson_video_tour = st.tabs([
+intro, guideline, samples, ai_movie, final_projects, lesson_video_tour, peer_feedback = st.tabs([
     "📘 Introduction",
     "📋 Guideline",
     "💡 Samples",
     "🎬 AI Movie",
     "🏆 Final Projects",
     "📹 Lesson Video Tour",
+    "💬 Peer-Feedback",
 ])
 
 with intro:
@@ -793,3 +794,37 @@ with lesson_video_tour:
         st.caption("The YouTube link opens in a new browser tab.")
     else:
         st.info("This group's video tour will be available soon.")
+
+# ==================================================
+# Peer Feedback: Fall 2026
+# ==================================================
+with peer_feedback:
+    import streamlit.components.v1 as components
+
+    PEER_FEEDBACK_URL = (
+        "https://mk316.github.io/"
+        "Digital-Literacy-Class/peer-feedback/"
+    )
+
+    st.markdown("## 💬 Peer Feedback")
+
+    st.markdown("""
+    Explore your group's feedback and reflect on your
+    learning design from the perspectives of your peers.
+
+    **The purpose of peer feedback is reflection and growth,
+    not ranking or comparison.**
+    """)
+
+    st.link_button(
+        "↗ Open Report in a New Tab",
+        PEER_FEEDBACK_URL
+    )
+
+    st.divider()
+
+    components.iframe(
+        PEER_FEEDBACK_URL,
+        height=1600,
+        scrolling=True
+    )
