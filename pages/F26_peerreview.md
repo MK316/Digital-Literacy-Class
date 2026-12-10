@@ -30,7 +30,7 @@ Base your evaluation on the presentation, activity demonstrations, and discussio
 | Item | Criterion | What to consider |
 | --- | --- | --- |
 | Q4 | **Learning Objectives (학습 목표)** | Are the learning objectives clearly stated and appropriate for the target learners? Do they identify what students are expected to learn? (학습 목표가 명확하게 제시되었으며 대상 학습자에게 적절한가? 학생들이 무엇을 배우게 되는지 구체적으로 제시하는가?) |
-| Q5 | **App Design (앱 설계)** | Is the multipage app logically organized? Can learners and teachers easily find and use the materials and activities? (멀티페이지 앱이 논리적으로 구성되어 있는가? 학습자와 교사가 자료와 활동을 쉽게 찾아 활용할 수 있는가?) |
+| Q5 | **App Design (앱 설계 용이성)** | Is the multipage app logically organized? Can learners and teachers easily find and use the materials and activities? (멀티페이지 앱이 논리적으로 구성되어 있는가? 학습자와 교사가 자료와 활동을 쉽게 찾아 활용할 수 있는가?) |
 | Q6 | **Learning Focus 1 (학습 영역 1)** | Do the first set of activities help learners achieve the objectives of the first language learning focus? (첫 번째 학습 활동이 해당 언어 학습 영역의 목표를 달성하는 데 도움이 되는가?) |
 | Q7 | **Learning Focus 2 (학습 영역 2)** | Do the second set of activities help learners achieve the objectives of the second language learning focus? (두 번째 학습 활동이 해당 언어 학습 영역의 목표를 달성하는 데 도움이 되는가?) |
 | Q8 | **Lesson Coherence (수업의 연계성)** | Are the two learning focuses meaningfully connected? Do the activities form a coherent lesson rather than a collection of separate exercises? (두 학습 영역이 유기적으로 연결되어 있는가? 개별 연습 문제의 단순한 모음이 아니라 일관성 있는 하나의 수업으로 구성되어 있는가?) |
