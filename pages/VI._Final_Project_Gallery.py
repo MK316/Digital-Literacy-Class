@@ -620,17 +620,31 @@ LESSON_URLS = {
 AI_MOVIE_URL = "https://youtu.be/f9mZyQEBnXc"  # Paste your YouTube video URL here.
 
 # ==================================================
+# Lesson Video Tours: Fall 2026 (Groups 1–6)
+# ==================================================
+LESSON_VIDEO_TOURS = {
+    "Group 1": "https://youtu.be/F0SyoU7I_JE?si=KHAPJNDDJpip4IhI",
+    "Group 2": "https://youtu.be/wdQhu9xp4aI",
+    "Group 3": "",
+    "Group 4": "https://www.youtube.com/watch?v=nCsoXDwXNos",
+    "Group 5": "https://www.youtube.com/watch?v=kH8ZaL9qd4U",
+    "Group 6": "https://youtu.be/Or1lfZWXsmU",
+}
+
+
+# ==================================================
 # Main Page
 # ==================================================
 # st.title("📘 Digital Literacy and English Education")
 st.caption("Fall 2026 | Final Group Project")
 
-intro, guideline, samples, ai_movie, final_projects = st.tabs([
+intro, guideline, samples, ai_movie, final_projects, lesson_video_tour = st.tabs([
     "📘 Introduction",
     "📋 Guideline",
     "💡 Samples",
     "🎬 AI Movie",
     "🏆 Final Projects",
+    "📹 Lesson Video Tour",
 ])
 
 with intro:
@@ -753,3 +767,29 @@ with ai_movie:
 # ==================================================
 with final_projects:
     display_fall_2026_final_project()
+
+# ==================================================
+# Lesson Video Tour: Fall 2026
+# ==================================================
+with lesson_video_tour:
+    st.markdown("## 📹 Lesson Video Tour")
+    st.write(
+        "Watch the English-language video tours created by each group. "
+        "Each tour introduces the lesson, the learning activities, "
+        "and how to use the app in an English classroom."
+    )
+
+    tour_group = st.selectbox(
+        "Select a group to watch its lesson video tour:",
+        list(LESSON_VIDEO_TOURS),
+        key="fall_2026_lesson_video_tour_group",
+    )
+    st.markdown(f"### 🎥 {tour_group} — Lesson Video Tour")
+
+    video_url = LESSON_VIDEO_TOURS[tour_group].strip()
+    if video_url:
+        st.video(video_url)
+        st.link_button("▶ Watch on YouTube", video_url)
+        st.caption("The YouTube link opens in a new browser tab.")
+    else:
+        st.info("This group's video tour will be available soon.")
