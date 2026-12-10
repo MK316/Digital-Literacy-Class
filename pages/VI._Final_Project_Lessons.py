@@ -30,7 +30,7 @@ FALL_2026_FINAL_PROJECTS = {
         "github": "https://github.com/u-109/F26G2_finalproject/blob/main/README.md",
     },
     "Group 3": {
-        "app": "",
+        "app": "https://hell0world.streamlit.app/",
         "github": "https://github.com/hej8419/F26G3_finalproject/blob/main/README.md",
     },
     "Group 4": {
