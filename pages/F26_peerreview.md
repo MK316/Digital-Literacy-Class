@@ -66,7 +66,7 @@ Identify a specific feature or activity and explain its educational value.
 
 *Example:* The vocabulary activity prepared learners for the speaking task, helping them use the new words in context.
 
-### Q13. One suggestion (Optional)
+### Q13. One suggestion
 
 **What could be improved to make this app more effective for English learning or classroom use?**
 
